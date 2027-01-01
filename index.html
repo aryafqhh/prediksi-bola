@@ -10,6 +10,7 @@
   .box{max-width:760px;margin:auto}
   h1{margin:4px 0 2px}
   h2{margin:18px 0 10px;font-size:22px;letter-spacing:.5px}
+  h3{margin:28px 0 4px;color:#38bdf8}
   .note{color:#94a3b8;font-size:13px}
   .nav{display:flex;gap:8px;margin:12px 0;position:sticky;top:0;background:#1e2a38;padding:8px 0;z-index:5}
   .nav button{flex:1;background:#2c3f54;color:#cbd5e1;border:0;padding:12px;border-radius:14px;font-size:15px;cursor:pointer}
@@ -40,6 +41,10 @@
   .al div{margin:3px 0}
   .rp{display:flex;justify-content:space-between;gap:12px;background:#1e2a38;border-radius:10px;padding:8px 12px;margin:6px 0;font-size:14px}
   .sum{background:#2c3f54;border-radius:16px;padding:12px 16px;margin:8px 0}
+  .wrap{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:14px}
+  th,td{padding:8px;border-bottom:1px solid #3b4f66;text-align:left}
+  th{color:#94a3b8;white-space:nowrap}
   .Masuk,.Menang{color:#4ade80}.Kalah{color:#f87171}.Push{color:#fbbf24}.Cek{color:#94a3b8}
 </style>
 </head>
@@ -72,6 +77,7 @@ let M=[],H=[];
 const nama=k=>(L.find(l=>l.k===k)||{n:k}).n;
 const cls=r=>r.split(' ')[0];
 const win=r=>r==='Masuk'||r==='Menang setengah';
+const row=(c,t='td')=>'<tr>'+c.map(x=>`<${t}>${x}</${t}>`).join('')+'</tr>';
 
 function kartu(x){
   const n=M.filter(m=>m.comp===x.k).length;
@@ -95,15 +101,28 @@ function matchCard(m){
     ${al.length?`<div class="al">Alternatif:${al.map(a=>`<div>• ${a.label} (${a.q}%, odds min ${a.odds})</div>`).join('')}</div>`:''}
   </div>`;
 }
+function tabelPrediksi(ms){
+  return `<h3>Tabel ringkas</h3><div class="wrap"><table>${
+    row(['WIB','Laga','Skor','Pilihan utama','Peluang','Odds min','H/S/T %','BTTS %','Gol'],'th')+
+    ms.map(m=>row([m.kickoff,`${m.home} vs ${m.away}`,m.score,m.picks[0].label,m.picks[0].q+'%',m.picks[0].odds,`${m.p1}/${m.px}/${m.p2}`,m.btts,m.exp])).join('')
+  }</table></div>`;
+}
 function detail(k){
   const x=L.find(l=>l.k===k);
   if(!x) return beranda();
   let h=`<button class="back" onclick="location.hash=''">← Kembali</button><h2>${x.n}</h2>`;
   if(x.soon) return h+'<p class="note">Data liga ini belum tersedia di sumber data kita. Segera hadir.</p>';
   const ms=M.filter(m=>m.comp===k);
-  h+=ms.length?ms.map(matchCard).join(''):'<p class="note">Tidak ada laga hari ini atau besok.</p>';
-  h+=`<span class="link" onclick="location.hash='riwayat/${k}'">Lihat riwayat hasil ${x.n} →</span>`;
+  if(!ms.length) h+='<p class="note">Tidak ada laga hari ini atau besok.</p>';
+  else h+=ms.map(matchCard).join('')+tabelPrediksi(ms);
+  h+=`<br><span class="link" onclick="location.hash='riwayat/${k}'">Lihat riwayat hasil ${x.n} →</span>`;
   return h;
+}
+function tabelRiwayat(all){
+  return `<h3>Tabel riwayat (semua liga)</h3><div class="wrap"><table>${
+    row(['Liga','Tanggal','Laga','Prediksi','Akhir','Pilihan utama','Hasil'],'th')+
+    all.map(r=>row([nama(r.comp),r.kickoff,`${r.home} vs ${r.away}`,r.score,r.final||'-',r.picks[0].label,`<b class="${cls(r.result)}">${r.result}</b>`])).join('')
+  }</table></div>`;
 }
 function riwayat(sub){
   const all=H.filter(r=>r.result!=='Menunggu');
@@ -118,14 +137,14 @@ function riwayat(sub){
   nilai.forEach(r=>{const n=r.picks[0].group;g[n]=g[n]||[0,0];g[n][1]++;if(win(r.result))g[n][0]++;});
   h+=`<div class="sum">Pilihan utama masuk (termasuk menang setengah): <b>${ok} dari ${nilai.length}</b>`+
      (Object.keys(g).length?`<div class="note">${Object.entries(g).map(([n,v])=>`${n} ${v[0]}/${v[1]}`).join(' · ')}</div>`:'')+`</div>`;
-  if(!hs.length) return h+'<p class="note">Belum ada laga selesai dalam 24 jam terakhir.</p>';
+  if(!all.length) return h+'<p class="note">Belum ada laga selesai dalam 24 jam terakhir.</p>';
   h+=hs.map(r=>`<div class="mc">
     <div class="ko">${nama(r.comp)} · ${r.kickoff} WIB</div>
     <div class="tm">${r.home} vs ${r.away}</div>
     <div class="sc">Skor akhir<b>${r.final||'-'}</b> <span class="note">(prediksi ${r.score})</span></div>
     ${r.picks.map((p,i)=>`<div class="rp"><span>${i?'Alt':'Utama'}: ${p.label}</span><b class="${cls(p.result)}">${p.result}</b></div>`).join('')}
   </div>`).join('');
-  return h;
+  return h+tabelRiwayat(all);
 }
 function render(){
   const k=location.hash.slice(1);
