@@ -1,5 +1,81 @@
 [
  {
+  "id": 567409,
+  "comp": "PPL",
+  "utc": "2027-01-02T20:30:00Z",
+  "kickoff": "03/01 03:30",
+  "home": "Sporting CP",
+  "away": "Santa Clara",
+  "final": "",
+  "result": "Menunggu",
+  "score": "1-1",
+  "p1": 44,
+  "px": 25,
+  "p2": 31,
+  "btts": 55,
+  "exp": 2.76,
+  "picks": [
+   {
+    "label": "Total → Under 3.5",
+    "group": "Total",
+    "spec": [
+     "tot",
+     "under",
+     3.5
+    ],
+    "q": 70,
+    "odds": 1.43,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Double Chance → 1X (rumah menang/seri)",
+    "group": "Double Chance",
+    "spec": [
+     "dc",
+     "1X"
+    ],
+    "q": 69,
+    "odds": 1.45,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 1 (+0.25)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "1",
+     0.25
+    ],
+    "q": 65,
+    "odds": 1.55,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Under 3",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "under",
+     3
+    ],
+    "q": 62,
+    "odds": 1.62,
+    "result": "Menunggu"
+   },
+   {
+    "label": "BTTS → Ya",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     1
+    ],
+    "q": 55,
+    "odds": 1.8,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
   "id": 567400,
   "comp": "PPL",
   "kickoff": "31/12 03:15",
@@ -49,6 +125,83 @@
     "q": 68,
     "odds": 1.47,
     "result": "Masuk"
+   }
+  ],
+  "done_at": "2027-01-01T13:35:08.449211+07:00"
+ },
+ {
+  "id": 567396,
+  "comp": "PPL",
+  "utc": "2027-01-03T15:30:00Z",
+  "kickoff": "03/01 22:30",
+  "home": "Moreirense",
+  "away": "Acad. Viseu",
+  "final": "",
+  "result": "Menunggu",
+  "score": "1-1",
+  "p1": 36,
+  "px": 25,
+  "p2": 39,
+  "btts": 59,
+  "exp": 2.95,
+  "picks": [
+   {
+    "label": "Total → Under 3.5",
+    "group": "Total",
+    "spec": [
+     "tot",
+     "under",
+     3.5
+    ],
+    "q": 66,
+    "odds": 1.52,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Over 2.25",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "over",
+     2.25
+    ],
+    "q": 64,
+    "odds": 1.57,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Double Chance → X2 (tandang menang/seri)",
+    "group": "Double Chance",
+    "spec": [
+     "dc",
+     "X2"
+    ],
+    "q": 64,
+    "odds": 1.57,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 2 (+0.5)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "2",
+     0.5
+    ],
+    "q": 64,
+    "odds": 1.57,
+    "result": "Menunggu"
+   },
+   {
+    "label": "BTTS → Ya",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     1
+    ],
+    "q": 59,
+    "odds": 1.68,
+    "result": "Menunggu"
    }
   ]
  },
@@ -127,6 +280,159 @@
   ]
  },
  {
+  "id": 564806,
+  "comp": "PD",
+  "utc": "2027-01-03T13:00:00Z",
+  "kickoff": "03/01 20:00",
+  "home": "Villarreal",
+  "away": "Sevilla FC",
+  "final": "",
+  "result": "Menunggu",
+  "score": "1-1",
+  "p1": 44,
+  "px": 24,
+  "p2": 32,
+  "btts": 62,
+  "exp": 3.12,
+  "picks": [
+   {
+    "label": "Double Chance → 1X (rumah menang/seri)",
+    "group": "Double Chance",
+    "spec": [
+     "dc",
+     "1X"
+    ],
+    "q": 68,
+    "odds": 1.47,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 1 (+0.25)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "1",
+     0.25
+    ],
+    "q": 64,
+    "odds": 1.57,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total → Under 3.5",
+    "group": "Total",
+    "spec": [
+     "tot",
+     "under",
+     3.5
+    ],
+    "q": 62,
+    "odds": 1.61,
+    "result": "Menunggu"
+   },
+   {
+    "label": "BTTS → Ya",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     1
+    ],
+    "q": 62,
+    "odds": 1.62,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Under 3.25",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "under",
+     3.25
+    ],
+    "q": 57,
+    "odds": 1.74,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
+  "id": 564805,
+  "comp": "PD",
+  "utc": "2027-01-02T20:00:00Z",
+  "kickoff": "03/01 03:00",
+  "home": "Espanyol",
+  "away": "Barça",
+  "final": "",
+  "result": "Menunggu",
+  "score": "0-2",
+  "p1": 15,
+  "px": 18,
+  "p2": 67,
+  "btts": 57,
+  "exp": 3.3,
+  "picks": [
+   {
+    "label": "Gol Berikutnya (1) → Tim 2",
+    "group": "Gol Berikutnya",
+    "spec": [
+     "next",
+     2
+    ],
+    "q": 67,
+    "odds": 1.48,
+    "result": "Menunggu"
+   },
+   {
+    "label": "1X2 → W2 (tandang menang)",
+    "group": "1X2",
+    "spec": [
+     "1x2",
+     "2"
+    ],
+    "q": 67,
+    "odds": 1.5,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 2 (-0.75)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "2",
+     -0.75
+    ],
+    "q": 63,
+    "odds": 1.6,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Over 2.75",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "over",
+     2.75
+    ],
+    "q": 60,
+    "odds": 1.68,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Hasil + Total → Tim 2 & Over 1.5",
+    "group": "Hasil + Total",
+    "spec": [
+     "combo",
+     "2",
+     "over",
+     1.5
+    ],
+    "q": 58,
+    "odds": 1.71,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
   "id": 564800,
   "comp": "PD",
   "kickoff": "02/01 22:15",
@@ -197,6 +503,160 @@
     ],
     "q": 53,
     "odds": 1.89,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
+  "id": 564799,
+  "comp": "PD",
+  "utc": "2027-01-02T17:30:00Z",
+  "kickoff": "03/01 00:30",
+  "home": "Real Sociedad",
+  "away": "Osasuna",
+  "final": "",
+  "result": "Menunggu",
+  "score": "2-1",
+  "p1": 54,
+  "px": 21,
+  "p2": 24,
+  "btts": 64,
+  "exp": 3.36,
+  "picks": [
+   {
+    "label": "BTTS → Ya",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     1
+    ],
+    "q": 64,
+    "odds": 1.57,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 1 (-0.25)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "1",
+     -0.25
+    ],
+    "q": 61,
+    "odds": 1.64,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Over 2.75",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "over",
+     2.75
+    ],
+    "q": 61,
+    "odds": 1.64,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Gol Berikutnya (1) → Tim 1",
+    "group": "Gol Berikutnya",
+    "spec": [
+     "next",
+     1
+    ],
+    "q": 59,
+    "odds": 1.7,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total → Under 3.5",
+    "group": "Total",
+    "spec": [
+     "tot",
+     "under",
+     3.5
+    ],
+    "q": 57,
+    "odds": 1.76,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
+  "id": 564798,
+  "comp": "PD",
+  "utc": "2027-01-03T15:15:00Z",
+  "kickoff": "03/01 22:15",
+  "home": "Real Madrid",
+  "away": "Getafe",
+  "final": "",
+  "result": "Menunggu",
+  "score": "2-0",
+  "p1": 85,
+  "px": 11,
+  "p2": 4,
+  "btts": 32,
+  "exp": 3.1,
+  "picks": [
+   {
+    "label": "BTTS → Tidak",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     0
+    ],
+    "q": 68,
+    "odds": 1.48,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 1 (-1.5)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "1",
+     -1.5
+    ],
+    "q": 64,
+    "odds": 1.56,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total → Under 3.5",
+    "group": "Total",
+    "spec": [
+     "tot",
+     "under",
+     3.5
+    ],
+    "q": 63,
+    "odds": 1.6,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Under 3.25",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "under",
+     3.25
+    ],
+    "q": 58,
+    "odds": 1.73,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Hasil + Total → Tim 1 & Over 2.5",
+    "group": "Hasil + Total",
+    "spec": [
+     "combo",
+     "1",
+     "over",
+     2.5
+    ],
+    "q": 56,
+    "odds": 1.77,
     "result": "Menunggu"
    }
   ]
@@ -1100,6 +1560,82 @@
   ]
  },
  {
+  "id": 560731,
+  "comp": "PL",
+  "utc": "2027-01-03T16:30:00Z",
+  "kickoff": "03/01 23:30",
+  "home": "Man City",
+  "away": "Tottenham",
+  "final": "",
+  "result": "Menunggu",
+  "score": "1-0",
+  "p1": 52,
+  "px": 26,
+  "p2": 23,
+  "btts": 48,
+  "exp": 2.48,
+  "picks": [
+   {
+    "label": "Total Asia → Over 1.75",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "over",
+     1.75
+    ],
+    "q": 66,
+    "odds": 1.5,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 2 (+1)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "2",
+     1
+    ],
+    "q": 64,
+    "odds": 1.55,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Gol Berikutnya (1) → Tim 1",
+    "group": "Gol Berikutnya",
+    "spec": [
+     "next",
+     1
+    ],
+    "q": 57,
+    "odds": 1.75,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Double Chance → 12 (tidak seri)",
+    "group": "Double Chance",
+    "spec": [
+     "dc",
+     "12"
+    ],
+    "q": 74,
+    "odds": 1.34,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total → Under 2.5",
+    "group": "Total",
+    "spec": [
+     "tot",
+     "under",
+     2.5
+    ],
+    "q": 55,
+    "odds": 1.82,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
   "id": 560730,
   "comp": "PL",
   "kickoff": "02/01 19:30",
@@ -1246,6 +1782,81 @@
     ],
     "q": 55,
     "odds": 1.82,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
+  "id": 560728,
+  "comp": "PL",
+  "utc": "2027-01-03T14:00:00Z",
+  "kickoff": "03/01 21:00",
+  "home": "Chelsea",
+  "away": "Newcastle",
+  "final": "",
+  "result": "Menunggu",
+  "score": "2-1",
+  "p1": 50,
+  "px": 21,
+  "p2": 29,
+  "btts": 70,
+  "exp": 3.72,
+  "picks": [
+   {
+    "label": "Double Chance → 1X (rumah menang/seri)",
+    "group": "Double Chance",
+    "spec": [
+     "dc",
+     "1X"
+    ],
+    "q": 71,
+    "odds": 1.41,
+    "result": "Menunggu"
+   },
+   {
+    "label": "BTTS → Ya",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     1
+    ],
+    "q": 70,
+    "odds": 1.42,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Over 3",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "over",
+     3
+    ],
+    "q": 64,
+    "odds": 1.55,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 2 (+1)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "2",
+     1
+    ],
+    "q": 63,
+    "odds": 1.58,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Gol Berikutnya (1) → Tim 1",
+    "group": "Gol Berikutnya",
+    "spec": [
+     "next",
+     1
+    ],
+    "q": 56,
+    "odds": 1.8,
     "result": "Menunggu"
    }
   ]
@@ -1631,6 +2242,82 @@
   ]
  },
  {
+  "id": 560722,
+  "comp": "PL",
+  "utc": "2027-01-02T17:30:00Z",
+  "kickoff": "03/01 00:30",
+  "home": "Bournemouth",
+  "away": "Aston Villa",
+  "final": "",
+  "result": "Menunggu",
+  "score": "1-1",
+  "p1": 41,
+  "px": 24,
+  "p2": 35,
+  "btts": 62,
+  "exp": 3.12,
+  "picks": [
+   {
+    "label": "Double Chance → 1X (rumah menang/seri)",
+    "group": "Double Chance",
+    "spec": [
+     "dc",
+     "1X"
+    ],
+    "q": 65,
+    "odds": 1.54,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 1 (+0.5)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "1",
+     0.5
+    ],
+    "q": 65,
+    "odds": 1.54,
+    "result": "Menunggu"
+   },
+   {
+    "label": "BTTS → Ya",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     1
+    ],
+    "q": 62,
+    "odds": 1.61,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total → Under 3.5",
+    "group": "Total",
+    "spec": [
+     "tot",
+     "under",
+     3.5
+    ],
+    "q": 62,
+    "odds": 1.61,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Under 3.25",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "under",
+     3.25
+    ],
+    "q": 57,
+    "odds": 1.74,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
   "id": 560721,
   "comp": "PL",
   "kickoff": "31/12 02:30",
@@ -1680,7 +2367,8 @@
     "odds": 1.47,
     "result": "Masuk"
    }
-  ]
+  ],
+  "done_at": "2027-01-01T13:35:08.449211+07:00"
  },
  {
   "id": 560718,
@@ -1732,7 +2420,8 @@
     "odds": 1.42,
     "result": "Masuk"
    }
-  ]
+  ],
+  "done_at": "2027-01-01T13:35:08.449211+07:00"
  },
  {
   "id": 560717,
@@ -1784,7 +2473,8 @@
     "odds": 1.5,
     "result": "Masuk"
    }
-  ]
+  ],
+  "done_at": "2027-01-01T13:35:08.449211+07:00"
  },
  {
   "id": 560715,
@@ -1836,7 +2526,8 @@
     "odds": 1.72,
     "result": "Cek manual"
    }
-  ]
+  ],
+  "done_at": "2027-01-01T13:35:08.449211+07:00"
  },
  {
   "id": 560714,
@@ -1888,7 +2579,8 @@
     "odds": 1.47,
     "result": "Kalah"
    }
-  ]
+  ],
+  "done_at": "2027-01-01T13:35:08.449211+07:00"
  },
  {
   "id": 560713,
@@ -1940,7 +2632,8 @@
     "odds": 1.53,
     "result": "Cek manual"
    }
-  ]
+  ],
+  "done_at": "2027-01-01T13:35:08.449211+07:00"
  },
  {
   "id": 560712,
@@ -1992,6 +2685,461 @@
     "q": 68,
     "odds": 1.47,
     "result": "Masuk"
+   }
+  ],
+  "done_at": "2027-01-01T13:35:08.449211+07:00"
+ },
+ {
+  "id": 559593,
+  "comp": "FL1",
+  "utc": "2027-01-03T16:15:00Z",
+  "kickoff": "03/01 23:15",
+  "home": "Lille",
+  "away": "Strasbourg",
+  "final": "",
+  "result": "Menunggu",
+  "score": "1-1",
+  "p1": 54,
+  "px": 24,
+  "p2": 22,
+  "btts": 52,
+  "exp": 2.7,
+  "picks": [
+   {
+    "label": "Total → Under 3.5",
+    "group": "Total",
+    "spec": [
+     "tot",
+     "under",
+     3.5
+    ],
+    "q": 71,
+    "odds": 1.4,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Under 3",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "under",
+     3
+    ],
+    "q": 63,
+    "odds": 1.58,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 2 (+1)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "2",
+     1
+    ],
+    "q": 61,
+    "odds": 1.63,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Gol Berikutnya (1) → Tim 1",
+    "group": "Gol Berikutnya",
+    "spec": [
+     "next",
+     1
+    ],
+    "q": 59,
+    "odds": 1.7,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Double Chance → 12 (tidak seri)",
+    "group": "Double Chance",
+    "spec": [
+     "dc",
+     "12"
+    ],
+    "q": 76,
+    "odds": 1.32,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
+  "id": 559592,
+  "comp": "FL1",
+  "utc": "2027-01-02T20:00:00Z",
+  "kickoff": "03/01 03:00",
+  "home": "Lorient",
+  "away": "Auxerre",
+  "final": "",
+  "result": "Menunggu",
+  "score": "1-0",
+  "p1": 59,
+  "px": 24,
+  "p2": 17,
+  "btts": 42,
+  "exp": 2.39,
+  "picks": [
+   {
+    "label": "Handicap Asia → Tim 1 (-0.25)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "1",
+     -0.25
+    ],
+    "q": 67,
+    "odds": 1.49,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Under 2.75",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "under",
+     2.75
+    ],
+    "q": 64,
+    "odds": 1.56,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Gol Berikutnya (1) → Tim 1",
+    "group": "Gol Berikutnya",
+    "spec": [
+     "next",
+     1
+    ],
+    "q": 62,
+    "odds": 1.6,
+    "result": "Menunggu"
+   },
+   {
+    "label": "1X2 → W1 (tuan rumah menang)",
+    "group": "1X2",
+    "spec": [
+     "1x2",
+     "1"
+    ],
+    "q": 59,
+    "odds": 1.7,
+    "result": "Menunggu"
+   },
+   {
+    "label": "BTTS → Tidak",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     0
+    ],
+    "q": 58,
+    "odds": 1.73,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
+  "id": 559591,
+  "comp": "FL1",
+  "utc": "2027-01-03T16:15:00Z",
+  "kickoff": "03/01 23:15",
+  "home": "Paris FC",
+  "away": "Le Havre",
+  "final": "",
+  "result": "Menunggu",
+  "score": "2-0",
+  "p1": 69,
+  "px": 19,
+  "p2": 12,
+  "btts": 47,
+  "exp": 2.88,
+  "picks": [
+   {
+    "label": "Gol Berikutnya (1) → Tim 1",
+    "group": "Gol Berikutnya",
+    "spec": [
+     "next",
+     1
+    ],
+    "q": 70,
+    "odds": 1.44,
+    "result": "Menunggu"
+   },
+   {
+    "label": "1X2 → W1 (tuan rumah menang)",
+    "group": "1X2",
+    "spec": [
+     "1x2",
+     "1"
+    ],
+    "q": 69,
+    "odds": 1.45,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total → Under 3.5",
+    "group": "Total",
+    "spec": [
+     "tot",
+     "under",
+     3.5
+    ],
+    "q": 67,
+    "odds": 1.48,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 1 (-0.75)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "1",
+     -0.75
+    ],
+    "q": 65,
+    "odds": 1.55,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Under 3.25",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "under",
+     3.25
+    ],
+    "q": 63,
+    "odds": 1.58,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
+  "id": 559590,
+  "comp": "FL1",
+  "utc": "2027-01-02T20:00:00Z",
+  "kickoff": "03/01 03:00",
+  "home": "Monaco",
+  "away": "Nice",
+  "final": "",
+  "result": "Menunggu",
+  "score": "1-1",
+  "p1": 44,
+  "px": 25,
+  "p2": 31,
+  "btts": 58,
+  "exp": 2.88,
+  "picks": [
+   {
+    "label": "Double Chance → 1X (rumah menang/seri)",
+    "group": "Double Chance",
+    "spec": [
+     "dc",
+     "1X"
+    ],
+    "q": 69,
+    "odds": 1.45,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total → Under 3.5",
+    "group": "Total",
+    "spec": [
+     "tot",
+     "under",
+     3.5
+    ],
+    "q": 68,
+    "odds": 1.48,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 1 (+0.25)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "1",
+     0.25
+    ],
+    "q": 64,
+    "odds": 1.55,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Under 3.25",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "under",
+     3.25
+    ],
+    "q": 63,
+    "odds": 1.58,
+    "result": "Menunggu"
+   },
+   {
+    "label": "BTTS → Ya",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     1
+    ],
+    "q": 58,
+    "odds": 1.73,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
+  "id": 559589,
+  "comp": "FL1",
+  "utc": "2027-01-02T20:00:00Z",
+  "kickoff": "03/01 03:00",
+  "home": "Toulouse",
+  "away": "Angers SCO",
+  "final": "",
+  "result": "Menunggu",
+  "score": "2-0",
+  "p1": 65,
+  "px": 20,
+  "p2": 16,
+  "btts": 55,
+  "exp": 3.13,
+  "picks": [
+   {
+    "label": "Gol Berikutnya (1) → Tim 1",
+    "group": "Gol Berikutnya",
+    "spec": [
+     "next",
+     1
+    ],
+    "q": 66,
+    "odds": 1.51,
+    "result": "Menunggu"
+   },
+   {
+    "label": "1X2 → W1 (tuan rumah menang)",
+    "group": "1X2",
+    "spec": [
+     "1x2",
+     "1"
+    ],
+    "q": 65,
+    "odds": 1.55,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 1 (-0.5)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "1",
+     -0.5
+    ],
+    "q": 65,
+    "odds": 1.55,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total → Under 3.5",
+    "group": "Total",
+    "spec": [
+     "tot",
+     "under",
+     3.5
+    ],
+    "q": 62,
+    "odds": 1.62,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Under 3.25",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "under",
+     3.25
+    ],
+    "q": 57,
+    "odds": 1.75,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
+  "id": 559588,
+  "comp": "FL1",
+  "utc": "2027-01-02T20:00:00Z",
+  "kickoff": "03/01 03:00",
+  "home": "Troyes",
+  "away": "Stade Rennais",
+  "final": "",
+  "result": "Menunggu",
+  "score": "1-2",
+  "p1": 29,
+  "px": 21,
+  "p2": 50,
+  "btts": 71,
+  "exp": 3.76,
+  "picks": [
+   {
+    "label": "Double Chance → X2 (tandang menang/seri)",
+    "group": "Double Chance",
+    "spec": [
+     "dc",
+     "X2"
+    ],
+    "q": 71,
+    "odds": 1.41,
+    "result": "Menunggu"
+   },
+   {
+    "label": "BTTS → Ya",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     1
+    ],
+    "q": 71,
+    "odds": 1.42,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Over 3",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "over",
+     3
+    ],
+    "q": 65,
+    "odds": 1.53,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 2 (0)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "2",
+     0
+    ],
+    "q": 63,
+    "odds": 1.58,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Gol Berikutnya (1) → Tim 2",
+    "group": "Gol Berikutnya",
+    "spec": [
+     "next",
+     2
+    ],
+    "q": 56,
+    "odds": 1.79,
+    "result": "Menunggu"
    }
   ]
  },
@@ -2071,6 +3219,81 @@
   ]
  },
  {
+  "id": 559586,
+  "comp": "FL1",
+  "utc": "2027-01-03T14:00:00Z",
+  "kickoff": "03/01 21:00",
+  "home": "Le Mans",
+  "away": "Olympique Lyon",
+  "final": "",
+  "result": "Menunggu",
+  "score": "1-1",
+  "p1": 29,
+  "px": 26,
+  "p2": 45,
+  "btts": 53,
+  "exp": 2.64,
+  "picks": [
+   {
+    "label": "Double Chance → X2 (tandang menang/seri)",
+    "group": "Double Chance",
+    "spec": [
+     "dc",
+     "X2"
+    ],
+    "q": 71,
+    "odds": 1.41,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Under 3",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "under",
+     3
+    ],
+    "q": 65,
+    "odds": 1.54,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 1 (+0.75)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "1",
+     0.75
+    ],
+    "q": 62,
+    "odds": 1.61,
+    "result": "Menunggu"
+   },
+   {
+    "label": "BTTS → Ya",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     1
+    ],
+    "q": 53,
+    "odds": 1.89,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Gol Berikutnya (1) → Tim 2",
+    "group": "Gol Berikutnya",
+    "spec": [
+     "next",
+     2
+    ],
+    "q": 52,
+    "odds": 1.91,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
   "id": 558478,
   "comp": "SA",
   "kickoff": "02/01 21:00",
@@ -2142,6 +3365,158 @@
     ],
     "q": 64,
     "odds": 1.57,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
+  "id": 558476,
+  "comp": "SA",
+  "utc": "2027-01-03T11:30:00Z",
+  "kickoff": "03/01 18:30",
+  "home": "Inter",
+  "away": "Sassuolo",
+  "final": "",
+  "result": "Menunggu",
+  "score": "3-1",
+  "p1": 78,
+  "px": 12,
+  "p2": 10,
+  "btts": 71,
+  "exp": 4.81,
+  "picks": [
+   {
+    "label": "BTTS → Ya",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     1
+    ],
+    "q": 71,
+    "odds": 1.41,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Hasil + Total → Tim 1 & Over 2.5",
+    "group": "Hasil + Total",
+    "spec": [
+     "combo",
+     "1",
+     "over",
+     2.5
+    ],
+    "q": 70,
+    "odds": 1.43,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 1 (-1.5)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "1",
+     -1.5
+    ],
+    "q": 61,
+    "odds": 1.64,
+    "result": "Menunggu"
+   },
+   {
+    "label": "1X2 → W1 (tuan rumah menang)",
+    "group": "1X2",
+    "spec": [
+     "1x2",
+     "1"
+    ],
+    "q": 78,
+    "odds": 1.28,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Gol Berikutnya (1) → Tim 1",
+    "group": "Gol Berikutnya",
+    "spec": [
+     "next",
+     1
+    ],
+    "q": 72,
+    "odds": 1.39,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
+  "id": 558475,
+  "comp": "SA",
+  "utc": "2027-01-02T19:45:00Z",
+  "kickoff": "03/01 02:45",
+  "home": "Monza",
+  "away": "Milan",
+  "final": "",
+  "result": "Menunggu",
+  "score": "1-2",
+  "p1": 24,
+  "px": 21,
+  "p2": 55,
+  "btts": 64,
+  "exp": 3.38,
+  "picks": [
+   {
+    "label": "BTTS → Ya",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     1
+    ],
+    "q": 64,
+    "odds": 1.57,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Over 2.75",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "over",
+     2.75
+    ],
+    "q": 61,
+    "odds": 1.63,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 2 (-0.25)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "2",
+     -0.25
+    ],
+    "q": 61,
+    "odds": 1.63,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Gol Berikutnya (1) → Tim 2",
+    "group": "Gol Berikutnya",
+    "spec": [
+     "next",
+     2
+    ],
+    "q": 59,
+    "odds": 1.69,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total → Under 3.5",
+    "group": "Total",
+    "spec": [
+     "tot",
+     "under",
+     3.5
+    ],
+    "q": 56,
+    "odds": 1.78,
     "result": "Menunggu"
    }
   ]
@@ -2291,6 +3666,235 @@
     ],
     "q": 61,
     "odds": 1.64,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
+  "id": 558471,
+  "comp": "SA",
+  "utc": "2027-01-02T17:00:00Z",
+  "kickoff": "03/01 00:00",
+  "home": "Roma",
+  "away": "Frosinone",
+  "final": "",
+  "result": "Menunggu",
+  "score": "3-1",
+  "p1": 70,
+  "px": 15,
+  "p2": 15,
+  "btts": 74,
+  "exp": 4.65,
+  "picks": [
+   {
+    "label": "1X2 → W1 (tuan rumah menang)",
+    "group": "1X2",
+    "spec": [
+     "1x2",
+     "1"
+    ],
+    "q": 70,
+    "odds": 1.42,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Gol Berikutnya (1) → Tim 1",
+    "group": "Gol Berikutnya",
+    "spec": [
+     "next",
+     1
+    ],
+    "q": 67,
+    "odds": 1.48,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 1 (-1)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "1",
+     -1
+    ],
+    "q": 64,
+    "odds": 1.57,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Hasil + Total → Tim 1 & Over 2.5",
+    "group": "Hasil + Total",
+    "spec": [
+     "combo",
+     "1",
+     "over",
+     2.5
+    ],
+    "q": 63,
+    "odds": 1.6,
+    "result": "Menunggu"
+   },
+   {
+    "label": "BTTS → Ya",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     1
+    ],
+    "q": 74,
+    "odds": 1.35,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
+  "id": 558470,
+  "comp": "SA",
+  "utc": "2027-01-03T14:00:00Z",
+  "kickoff": "03/01 21:00",
+  "home": "Como 1907",
+  "away": "Lecce",
+  "final": "",
+  "result": "Menunggu",
+  "score": "2-0",
+  "p1": 73,
+  "px": 17,
+  "p2": 9,
+  "btts": 43,
+  "exp": 2.91,
+  "picks": [
+   {
+    "label": "Total → Under 3.5",
+    "group": "Total",
+    "spec": [
+     "tot",
+     "under",
+     3.5
+    ],
+    "q": 67,
+    "odds": 1.5,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 1 (-1)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "1",
+     -1
+    ],
+    "q": 65,
+    "odds": 1.54,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Over 2.25",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "over",
+     2.25
+    ],
+    "q": 63,
+    "odds": 1.59,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Hasil + Total → Tim 1 & Over 1.5",
+    "group": "Hasil + Total",
+    "spec": [
+     "combo",
+     "1",
+     "over",
+     1.5
+    ],
+    "q": 61,
+    "odds": 1.63,
+    "result": "Menunggu"
+   },
+   {
+    "label": "BTTS → Tidak",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     0
+    ],
+    "q": 57,
+    "odds": 1.77,
+    "result": "Menunggu"
+   }
+  ]
+ },
+ {
+  "id": 558469,
+  "comp": "SA",
+  "utc": "2027-01-03T14:00:00Z",
+  "kickoff": "03/01 21:00",
+  "home": "Udinese",
+  "away": "Atalanta",
+  "final": "",
+  "result": "Menunggu",
+  "score": "1-2",
+  "p1": 29,
+  "px": 21,
+  "p2": 50,
+  "btts": 69,
+  "exp": 3.61,
+  "picks": [
+   {
+    "label": "Double Chance → X2 (tandang menang/seri)",
+    "group": "Double Chance",
+    "spec": [
+     "dc",
+     "X2"
+    ],
+    "q": 71,
+    "odds": 1.41,
+    "result": "Menunggu"
+   },
+   {
+    "label": "BTTS → Ya",
+    "group": "BTTS",
+    "spec": [
+     "btts",
+     1
+    ],
+    "q": 69,
+    "odds": 1.45,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Handicap Asia → Tim 1 (+1)",
+    "group": "Handicap Asia",
+    "spec": [
+     "ah",
+     "1",
+     1
+    ],
+    "q": 63,
+    "odds": 1.58,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Total Asia → Over 3",
+    "group": "Total Asia",
+    "spec": [
+     "tot",
+     "over",
+     3
+    ],
+    "q": 62,
+    "odds": 1.62,
+    "result": "Menunggu"
+   },
+   {
+    "label": "Gol Berikutnya (1) → Tim 2",
+    "group": "Gol Berikutnya",
+    "spec": [
+     "next",
+     2
+    ],
+    "q": 56,
+    "odds": 1.8,
     "result": "Menunggu"
    }
   ]
