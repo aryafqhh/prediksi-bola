@@ -226,6 +226,20 @@ def wib(utc):
     return dt.datetime.fromisoformat(utc.replace("Z", "+00:00")).astimezone(WIB)
 
 
+def prune(hist, now):
+    keep = {}
+    for k, h in hist.items():
+        if h.get("done_at"):
+            if now - dt.datetime.fromisoformat(h["done_at"]) > dt.timedelta(hours=24):
+                continue
+        elif h.get("utc"):
+            ko = dt.datetime.fromisoformat(h["utc"].replace("Z", "+00:00"))
+            if now - ko > dt.timedelta(hours=72):
+                continue
+        keep[k] = h
+    return keep
+
+
 def main():
     now = dt.datetime.now(WIB)
     today = now.date()
@@ -254,14 +268,15 @@ def main():
         for m in ms:
             hid, aid = m["homeTeam"]["id"], m["awayTeam"]["id"]
             ko = wib(m["utcDate"])
-            if m["status"] in ("SCHEDULED", "TIMED") and (ko.date() - today).days in (0, 1):
+            if m["status"] in ("SCHEDULED", "TIMED") and (ko.date() - today).days in (0, 1, 2):
                 if m["id"] in hist:
                     shown.append(hist[m["id"]])
                     continue
                 pr = model(avg, st, hid, aid)
                 if not pr:
                     continue
-                row = dict(id=m["id"], comp=code, kickoff=ko.strftime("%d/%m %H:%M"),
+                row = dict(id=m["id"], comp=code, utc=m["utcDate"],
+                           kickoff=ko.strftime("%d/%m %H:%M"),
                            home=m["homeTeam"]["shortName"] or m["homeTeam"]["name"],
                            away=m["awayTeam"]["shortName"] or m["awayTeam"]["name"],
                            final="", result="Menunggu", **pr)
@@ -273,10 +288,13 @@ def main():
                     continue
                 h = hist[m["id"]]
                 h["final"] = f'{ft["home"]}-{ft["away"]}'
+                if not h.get("done_at"):
+                    h["done_at"] = now.isoformat()
                 for p in h["picks"]:
                     p["result"] = grade(p["spec"], ft["home"], ft["away"])
                 h["result"] = h["picks"][0]["result"]
 
+    hist = prune(hist, now)
     shown.sort(key=lambda r: r["kickoff"][6:] + r["kickoff"][:5])
     json.dump(dict(updated=now.strftime("%d/%m/%Y %H:%M WIB"), matches=shown),
               open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
