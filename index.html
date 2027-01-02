@@ -4,162 +4,721 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prediksi Bola</title>
+
 <style>
   *{box-sizing:border-box}
-  body{font-family:system-ui,sans-serif;background:#1e2a38;color:#e8eef5;margin:0;padding:16px}
+  body{
+    font-family:system-ui,sans-serif;
+    background:#1e2a38;
+    color:#e8eef5;
+    margin:0;
+    padding:16px;
+    line-height:1.5;
+  }
   .box{max-width:760px;margin:auto}
   h1{margin:4px 0 2px}
   h2{margin:18px 0 10px;font-size:22px;letter-spacing:.5px}
   h3{margin:28px 0 4px;color:#38bdf8}
   .note{color:#94a3b8;font-size:13px}
-  .nav{display:flex;gap:8px;margin:12px 0;position:sticky;top:0;background:#1e2a38;padding:8px 0;z-index:5}
-  .nav button{flex:1;background:#2c3f54;color:#cbd5e1;border:0;padding:12px;border-radius:14px;font-size:15px;cursor:pointer}
-  .nav button.on{background:#38bdf8;color:#0f172a;font-weight:700}
-  .card{display:flex;align-items:center;gap:16px;background:#2c3f54;border-radius:22px;padding:14px 18px;margin:10px 0;cursor:pointer;transition:.15s}
+
+  .nav{
+    display:flex;
+    gap:8px;
+    margin:12px 0;
+    position:sticky;
+    top:0;
+    background:#1e2a38;
+    padding:8px 0;
+    z-index:5;
+  }
+  .nav button{
+    flex:1;
+    background:#2c3f54;
+    color:#cbd5e1;
+    border:0;
+    padding:12px;
+    min-height:44px;
+    border-radius:14px;
+    font-size:15px;
+    cursor:pointer;
+  }
+  .nav button.on{
+    background:#38bdf8;
+    color:#0f172a;
+    font-weight:700;
+  }
+  button:focus-visible,a:focus-visible{
+    outline:3px solid #fbbf24;
+    outline-offset:3px;
+  }
+
+  .card{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    width:100%;
+    border:0;
+    text-align:left;
+    font-family:inherit;
+    color:inherit;
+    background:#2c3f54;
+    border-radius:22px;
+    padding:14px 18px;
+    margin:10px 0;
+    cursor:pointer;
+    transition:.15s;
+  }
   .card:hover{background:#34506b}
   .card.off{opacity:.55}
-  .ico{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;flex:none}
-  .nm{font-size:19px;font-weight:600;flex:1}
-  .cnt{background:#1e2a38;border-radius:999px;padding:4px 12px;font-size:14px;color:#cbd5e1}
+  .ico{
+    width:56px;
+    height:56px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:18px;
+    font-weight:800;
+    flex:none;
+  }
+  .nm{font-size:19px;font-weight:600;flex:1;min-width:0}
+  .cnt{
+    background:#1e2a38;
+    border-radius:999px;
+    padding:4px 12px;
+    font-size:14px;
+    color:#cbd5e1;
+    white-space:nowrap;
+  }
   .cnt.soon{color:#fbbf24}
-  .back{background:#2c3f54;color:#e8eef5;border:0;border-radius:999px;padding:10px 18px;cursor:pointer;font-size:14px;margin:8px 0}
-  .link{color:#38bdf8;cursor:pointer;font-size:14px;display:inline-block;margin-top:12px}
-  .chips{display:flex;gap:8px;overflow-x:auto;padding:6px 0 10px}
-  .chip{background:#2c3f54;color:#cbd5e1;border:0;padding:8px 14px;border-radius:999px;white-space:nowrap;cursor:pointer;font-size:13px}
+
+  .back{
+    background:#2c3f54;
+    color:#e8eef5;
+    border:0;
+    border-radius:999px;
+    padding:10px 18px;
+    min-height:44px;
+    cursor:pointer;
+    font-size:14px;
+    margin:8px 0;
+  }
+  .link{
+    color:#38bdf8;
+    font-size:14px;
+    display:inline-block;
+    margin-top:12px;
+    padding:8px 0;
+    text-decoration:none;
+  }
+  .chips{
+    display:flex;
+    gap:8px;
+    overflow-x:auto;
+    padding:6px 0 10px;
+  }
+  .chip{
+    background:#2c3f54;
+    color:#cbd5e1;
+    border:0;
+    padding:10px 14px;
+    min-height:44px;
+    border-radius:999px;
+    white-space:nowrap;
+    cursor:pointer;
+    font-size:13px;
+  }
   .chip.on{background:#38bdf8;color:#0f172a;font-weight:700}
-  .mc{background:#2c3f54;border-radius:20px;padding:16px;margin:12px 0}
+
+  .date-heading{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:12px 14px;
+    margin:24px 0 10px;
+    border-left:4px solid #38bdf8;
+    border-radius:10px;
+    background:#24364a;
+    color:#e8eef5;
+    font-size:16px;
+  }
+  .date-heading small{
+    color:#94a3b8;
+    font-size:12px;
+    font-weight:400;
+    white-space:nowrap;
+  }
+  .mc{
+    background:#2c3f54;
+    border-radius:20px;
+    padding:16px;
+    margin:12px 0;
+  }
   .ko{color:#94a3b8;font-size:13px}
-  .tm{font-size:18px;font-weight:600;margin:4px 0}
+  .tm{font-size:18px;font-weight:600;margin:4px 0;overflow-wrap:anywhere}
   .sc{font-size:15px;color:#cbd5e1}
   .sc b{font-size:26px;color:#fff;margin-left:6px}
   .st{color:#94a3b8;font-size:13px;margin:4px 0 10px}
-  .pk{background:#1e2a38;border-left:4px solid #38bdf8;border-radius:12px;padding:10px 14px}
+  .pk{
+    background:#1e2a38;
+    border-left:4px solid #38bdf8;
+    border-radius:12px;
+    padding:10px 14px;
+  }
   .pk .lb{font-size:11px;color:#38bdf8;letter-spacing:1px}
   .pk b{font-size:16px}
   .pk .dt{font-size:13px;color:#cbd5e1;margin-top:2px}
   .al{margin-top:8px;font-size:13px;color:#94a3b8}
   .al div{margin:3px 0}
-  .rp{display:flex;justify-content:space-between;gap:12px;background:#1e2a38;border-radius:10px;padding:8px 12px;margin:6px 0;font-size:14px}
-  .sum{background:#2c3f54;border-radius:16px;padding:12px 16px;margin:8px 0}
+  .rp{
+    display:flex;
+    justify-content:space-between;
+    gap:12px;
+    background:#1e2a38;
+    border-radius:10px;
+    padding:8px 12px;
+    margin:6px 0;
+    font-size:14px;
+  }
+  .rp b{flex-shrink:0;text-align:right}
+  .sum{
+    background:#2c3f54;
+    border-radius:16px;
+    padding:12px 16px;
+    margin:8px 0;
+  }
   .wrap{overflow-x:auto}
-  table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:14px}
-  th,td{padding:8px;border-bottom:1px solid #3b4f66;text-align:left}
+  table{
+    width:100%;
+    border-collapse:collapse;
+    margin:8px 0 16px;
+    font-size:14px;
+  }
+  th,td{
+    padding:10px 8px;
+    border-bottom:1px solid #3b4f66;
+    text-align:left;
+  }
   th{color:#94a3b8;white-space:nowrap}
-  .Masuk,.Menang{color:#4ade80}.Kalah{color:#f87171}.Push{color:#fbbf24}.Cek{color:#94a3b8}
+  td{min-width:80px}
+  .Masuk,.Menang{color:#4ade80}
+  .Kalah{color:#f87171}
+  .Push{color:#fbbf24}
+  .Cek{color:#94a3b8}
+  .message{
+    color:#94a3b8;
+    background:#2c3f54;
+    border-radius:16px;
+    padding:20px;
+    margin:16px 0;
+  }
+  footer{margin-top:28px;border-top:1px solid #3b4f66;padding-top:12px}
+
+  @media(max-width:480px){
+    body{padding:12px}
+    .card{gap:10px;padding:12px}
+    .ico{width:44px;height:44px;font-size:15px}
+    .nm{font-size:16px}
+    .cnt{padding:4px 9px;font-size:12px}
+    .mc{padding:14px}
+    .tm{font-size:17px}
+    .date-heading{font-size:14px}
+  }
 </style>
 </head>
-<body><div class="box">
-<h1>Prediksi Bola</h1>
-<p class="note" id="upd"></p>
-<div class="nav">
-  <button id="n1" onclick="location.hash=''">Prediksi</button>
-  <button id="n2" onclick="location.hash='riwayat'">Riwayat</button>
+
+<body>
+<div class="box">
+  <h1>Prediksi Bola</h1>
+  <p class="note" id="upd">Memuat waktu pembaruan…</p>
+
+  <div class="nav">
+    <button id="n1" onclick="location.hash=''">Prediksi</button>
+    <button id="n2" onclick="location.hash='riwayat'">Riwayat</button>
+  </div>
+
+  <div id="isi" aria-live="polite">
+    <p class="message">Memuat data pertandingan…</p>
+  </div>
+
+  <footer>
+    <p class="note">
+      Prediksi dihitung dari model statistik sederhana
+      (rata-rata gol klasemen). Angka peluang adalah perkiraan model,
+      bukan jaminan hasil. Analisis ini bukan ajakan bertaruh. 18+.
+    </p>
+  </footer>
 </div>
-<div id="isi"></div>
-<p class="note">Prediksi dihitung dari model statistik sederhana (rata-rata gol klasemen). "Odds minimal" = 1 dibagi peluang; pilihan baru layak bila odds di tempat lain lebih tinggi dari angka itu. Bukan jaminan hasil. 18+.</p>
-</div>
+
 <script>
 const L=[
- {k:'CL',n:'Liga Champions',top:1,g:'linear-gradient(135deg,#1e1b8f,#8b3dff)',e:'⚽'},
- {k:'PL',n:'Premier League (EPL)',top:1,g:'linear-gradient(135deg,#3b0764,#7e22ce)',e:'⚽'},
- {k:'PD',n:'La Liga',top:1,g:'linear-gradient(135deg,#9f1239,#f43f5e)',e:'⚽'},
- {k:'SA',n:'Serie A',g:'linear-gradient(135deg,#1d4ed8,#3b82f6)',e:'⚽'},
- {k:'BL1',n:'Bundesliga',g:'linear-gradient(135deg,#b91c1c,#f97316)',e:'⚽'},
- {k:'FL1',n:'Ligue 1',g:'linear-gradient(135deg,#1e3a8a,#06b6d4)',e:'⚽'},
- {k:'PPL',n:'Primeira Liga (Portugal)',g:'linear-gradient(135deg,#15803d,#dc2626)',e:'⚽'},
- {k:'DED',n:'Eredivisie (Belanda)',g:'linear-gradient(135deg,#ea580c,#fb923c)',e:'⚽'},
- {k:'ELC',n:'Championship (Inggris 2)',g:'linear-gradient(135deg,#4c1d95,#6366f1)',e:'⚽'},
-  {k:'SAU',n:'Liga Arab Saudi (Saudi Pro)',soon:1,g:'linear-gradient(135deg,#166534,#22c55e)',e:'⚽'},
- {k:'ACL',n:'AFC Champions League Elite',soon:1,g:'linear-gradient(135deg,#0f766e,#14b8a6)',e:'⚽'},
- {k:'EL',n:'Europa League',soon:1,g:'linear-gradient(135deg,#7c2d12,#f97316)',e:'⚽'},
- {k:'ECL',n:'UECL (Conference League)',soon:1,g:'linear-gradient(135deg,#052e16,#22c55e)',e:'⚽'},
- {k:'UNL',n:'UEFA Liga Negara',soon:1,g:'linear-gradient(135deg,#1e3a8a,#facc15)',e:'⭐'}
+  {k:'CL',n:'Liga Champions',top:1,g:'linear-gradient(135deg,#1e1b8f,#8b3dff)'},
+  {k:'PL',n:'Premier League (EPL)',top:1,g:'linear-gradient(135deg,#3b0764,#7e22ce)'},
+  {k:'PD',n:'La Liga',top:1,g:'linear-gradient(135deg,#9f1239,#f43f5e)'},
+  {k:'SA',n:'Serie A',g:'linear-gradient(135deg,#1d4ed8,#3b82f6)'},
+  {k:'BL1',n:'Bundesliga',g:'linear-gradient(135deg,#b91c1c,#f97316)'},
+  {k:'FL1',n:'Ligue 1',g:'linear-gradient(135deg,#1e3a8a,#06b6d4)'},
+  {k:'PPL',n:'Primeira Liga (Portugal)',g:'linear-gradient(135deg,#15803d,#dc2626)'},
+  {k:'DED',n:'Eredivisie (Belanda)',g:'linear-gradient(135deg,#ea580c,#fb923c)'},
+  {k:'ELC',n:'Championship (Inggris 2)',g:'linear-gradient(135deg,#4c1d95,#6366f1)'},
+  {k:'SAU',n:'Liga Arab Saudi (Saudi Pro)',soon:1,g:'linear-gradient(135deg,#166534,#22c55e)'},
+  {k:'ACL',n:'AFC Champions League Elite',soon:1,g:'linear-gradient(135deg,#0f766e,#14b8a6)'},
+  {k:'EL',n:'Europa League',soon:1,g:'linear-gradient(135deg,#7c2d12,#f97316)'},
+  {k:'ECL',n:'UECL (Conference League)',soon:1,g:'linear-gradient(135deg,#052e16,#22c55e)'},
+  {k:'UNL',n:'UEFA Liga Negara',soon:1,g:'linear-gradient(135deg,#1e3a8a,#facc15)'}
 ];
+
 let M=[],H=[];
+let siap=false;
+let historyError=false;
+let acuan=Date.now();
+
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({
+  '&':'&amp;',
+  '<':'&lt;',
+  '>':'&gt;',
+  '"':'&quot;',
+  "'":'&#39;'
+}[c]));
+
 const nama=k=>(L.find(l=>l.k===k)||{n:k}).n;
-const cls=r=>r.split(' ')[0];
 const win=r=>r==='Masuk'||r==='Menang setengah';
-const row=(c,t='td')=>'<tr>'+c.map(x=>`<${t}>${x}</${t}>`).join('')+'</tr>';
+const picks=m=>Array.isArray(m.picks)?m.picks:[];
+const utama=m=>picks(m)[0]||{};
+const cls=r=>{
+  const c=String(r||'').split(' ')[0];
+  return ['Masuk','Menang','Kalah','Push','Cek'].includes(c)?c:'Cek';
+};
+
+const row=(cells,tag='td')=>
+  '<tr>'+cells.map(c=>`<${tag}>${c}</${tag}>`).join('')+'</tr>';
+
+function waktuWIB(y,mo,d,h=0,mi=0){
+  const t=Date.UTC(y,mo-1,d,h-7,mi);
+  const cek=new Date(t+7*3600000);
+  if(
+    cek.getUTCFullYear()!==y ||
+    cek.getUTCMonth()!==mo-1 ||
+    cek.getUTCDate()!==d ||
+    h<0 || h>23 || mi<0 || mi>59
+  ) return NaN;
+  return t;
+}
+
+function bacaWaktu(teks){
+  const s=String(teks||'').trim();
+
+  const lokal=s.match(
+    /^(\d{1,2})\/(\d{1,2})(?:\/(\d{4}))?\s+(\d{1,2}):(\d{2})(?:\s*WIB)?$/i
+  );
+
+  if(lokal){
+    const hari=Number(lokal[1]);
+    const bulan=Number(lokal[2]);
+    const jam=Number(lokal[4]);
+    const menit=Number(lokal[5]);
+
+    if(lokal[3]){
+      return waktuWIB(Number(lokal[3]),bulan,hari,jam,menit);
+    }
+
+    const tahun=new Date(acuan+7*3600000).getUTCFullYear();
+    const kandidat=[tahun-1,tahun,tahun+1]
+      .map(y=>waktuWIB(y,bulan,hari,jam,menit))
+      .filter(Number.isFinite);
+
+    kandidat.sort((a,b)=>Math.abs(a-acuan)-Math.abs(b-acuan));
+    return kandidat[0]??NaN;
+  }
+
+  if(/^\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}/.test(s)){
+    let iso=s.replace(' ','T').replace(/\s*WIB$/i,'+07:00');
+    if(!/(?:Z|[+-]\d{2}:?\d{2})$/i.test(iso)){
+      iso+='+07:00';
+    }
+    return Date.parse(iso);
+  }
+
+  return NaN;
+}
+
+function urutkan(data,terbalik=false){
+  return [...data].sort((a,b)=>{
+    const ta=bacaWaktu(a.kickoff);
+    const tb=bacaWaktu(b.kickoff);
+
+    if(!Number.isFinite(ta)&&!Number.isFinite(tb)) return 0;
+    if(!Number.isFinite(ta)) return 1;
+    if(!Number.isFinite(tb)) return -1;
+
+    return terbalik?tb-ta:ta-tb;
+  });
+}
+
+function labelWaktu(teks){
+  const t=bacaWaktu(teks);
+  if(!Number.isFinite(t)) return String(teks||'Waktu belum tersedia');
+
+  const d=new Date(t+7*3600000);
+  const dua=n=>String(n).padStart(2,'0');
+
+  return `${dua(d.getUTCDate())}/${dua(d.getUTCMonth()+1)} `+
+    `${dua(d.getUTCHours())}:${dua(d.getUTCMinutes())} WIB`;
+}
+
+function kelompokTanggal(ms){
+  const grup=new Map();
+
+  ms.forEach(m=>{
+    const t=bacaWaktu(m.kickoff);
+    let key='tanpa-tanggal';
+    let judul='Tanggal belum tersedia';
+
+    if(Number.isFinite(t)){
+      const d=new Date(t+7*3600000);
+      key=`${d.getUTCFullYear()}-${d.getUTCMonth()+1}-${d.getUTCDate()}`;
+      judul=new Intl.DateTimeFormat('id-ID',{
+        timeZone:'Asia/Jakarta',
+        weekday:'long',
+        day:'numeric',
+        month:'long',
+        year:'numeric'
+      }).format(new Date(t));
+    }
+
+    if(!grup.has(key)) grup.set(key,{judul,laga:[]});
+    grup.get(key).laga.push(m);
+  });
+
+  return [...grup.values()].map(g=>`
+    <section>
+      <h3 class="date-heading">
+        <span>${esc(g.judul)}</span>
+        <small>${g.laga.length} pertandingan</small>
+      </h3>
+      ${g.laga.map(matchCard).join('')}
+    </section>
+  `).join('');
+}
 
 function kartu(x){
   const n=M.filter(m=>m.comp===x.k).length;
-  const badge=x.soon?'<span class="cnt soon">Segera</span>':`<span class="cnt">${n}</span>`;
-  return `<div class="card ${x.soon?'off':''}" onclick="location.hash='${x.k}'">
-    <div class="ico" style="background:${x.g}">${x.e}</div><div class="nm">${x.n}</div>${badge}</div>`;
+  const badge=x.soon
+    ?'<span class="cnt soon">Segera</span>'
+    :`<span class="cnt">${n} laga</span>`;
+
+  return `
+    <button class="card ${x.soon?'off':''}"
+      onclick="location.hash='${x.k}'">
+      <span class="ico" style="background:${x.g}">${esc(x.k)}</span>
+      <span class="nm">${esc(x.n)}</span>
+      ${badge}
+    </button>
+  `;
 }
+
 function beranda(){
-  return `<h2>TOP-EVENTS</h2>${L.filter(x=>x.top).map(kartu).join('')}
-  <h2>LIGA LAINNYA</h2>${L.filter(x=>!x.top).map(kartu).join('')}`;
+  return `
+    <h2>TOP-EVENTS</h2>
+    ${L.filter(x=>x.top).map(kartu).join('')}
+    <h2>LIGA LAINNYA</h2>
+    ${L.filter(x=>!x.top).map(kartu).join('')}
+  `;
 }
+
 function matchCard(m){
-  const [p,...al]=m.picks;
-  return `<div class="mc">
-    <div class="ko">${m.kickoff} WIB</div>
-    <div class="tm">${m.home} vs ${m.away}</div>
-    <div class="sc">Prediksi skor<b>${m.score}</b></div>
-    <div class="st">Menang/Seri/Tandang: ${m.p1}% / ${m.px}% / ${m.p2}% · BTTS ${m.btts}% · Perkiraan gol ${m.exp}</div>
-    <div class="pk"><div class="lb">PILIHAN UTAMA</div><b>${p.label}</b>
-      <div class="dt">Peluang ${p.q}% · Odds minimal ${p.odds}</div></div>
-    ${al.length?`<div class="al">Alternatif:${al.map(a=>`<div>• ${a.label} (${a.q}%, odds min ${a.odds})</div>`).join('')}</div>`:''}
-  </div>`;
+  const [p,...al]=picks(m);
+
+  return `
+    <article class="mc">
+      <div class="ko">${esc(labelWaktu(m.kickoff))}</div>
+      <div class="tm">${esc(m.home)} vs ${esc(m.away)}</div>
+      <div class="sc">Prediksi skor <b>${esc(m.score)}</b></div>
+      <div class="st">
+        Tuan rumah/Seri/Tandang:
+        ${esc(m.p1)}% / ${esc(m.px)}% / ${esc(m.p2)}%
+        · BTTS ${esc(m.btts)}%
+        · Perkiraan gol ${esc(m.exp)}
+      </div>
+      ${p?`
+        <div class="pk">
+          <div class="lb">PILIHAN UTAMA</div>
+          <b>${esc(p.label)}</b>
+          <div class="dt">
+            Peluang ${esc(p.q)}% · Odds minimal ${esc(p.odds)}
+          </div>
+        </div>
+      `:'<p class="note">Pilihan utama belum tersedia.</p>'}
+      ${al.length?`
+        <div class="al">
+          Alternatif:
+          ${al.map(a=>`
+            <div>
+              • ${esc(a.label)}
+              (${esc(a.q)}%, odds min ${esc(a.odds)})
+            </div>
+          `).join('')}
+        </div>
+      `:''}
+    </article>
+  `;
 }
+
 function tabelPrediksi(ms){
-  return `<h3>Tabel ringkas</h3><div class="wrap"><table>${
-    row(['WIB','Laga','Skor','Pilihan utama','Peluang','Odds min','H/S/T %','BTTS %','Gol'],'th')+
-    ms.map(m=>row([m.kickoff,`${m.home} vs ${m.away}`,m.score,m.picks[0].label,m.picks[0].q+'%',m.picks[0].odds,`${m.p1}/${m.px}/${m.p2}`,m.btts,m.exp])).join('')
-  }</table></div>`;
+  return `
+    <h3>Tabel ringkas</h3>
+    <p class="note">Urutan tanggal dan jam paling awal. Geser tabel ke samping jika perlu.</p>
+    <div class="wrap">
+      <table>
+        <thead>
+          ${row([
+            'Tanggal / WIB','Laga','Skor','Pilihan utama',
+            'Peluang','Odds min','H/S/T %','BTTS %','Gol'
+          ],'th')}
+        </thead>
+        <tbody>
+          ${ms.map(m=>{
+            const p=utama(m);
+            return row([
+              esc(labelWaktu(m.kickoff)),
+              `${esc(m.home)} vs ${esc(m.away)}`,
+              esc(m.score),
+              esc(p.label||'-'),
+              p.q==null?'-':esc(p.q)+'%',
+              esc(p.odds??'-'),
+              `${esc(m.p1)}/${esc(m.px)}/${esc(m.p2)}`,
+              esc(m.btts),
+              esc(m.exp)
+            ]);
+          }).join('')}
+        </tbody>
+      </table>
+    </div>
+  `;
 }
+
 function detail(k){
   const x=L.find(l=>l.k===k);
   if(!x) return beranda();
-  let h=`<button class="back" onclick="location.hash=''">← Kembali</button><h2>${x.n}</h2>`;
-  if(x.soon) return h+'<p class="note">Data liga ini belum tersedia di sumber data kita. Segera hadir.</p>';
-  const ms=M.filter(m=>m.comp===k);
-  if(!ms.length) h+='<p class="note">Tidak ada laga hari ini atau besok.</p>';
-  else h+=ms.map(matchCard).join('')+tabelPrediksi(ms);
-  h+=`<br><span class="link" onclick="location.hash='riwayat/${k}'">Lihat riwayat hasil ${x.n} →</span>`;
-  return h;
+
+  let html=`
+    <button class="back" onclick="location.hash=''">← Kembali</button>
+    <h2>${esc(x.n)}</h2>
+  `;
+
+  if(x.soon){
+    return html+`
+      <p class="message">
+        Data liga ini belum tersedia di sumber data kita. Segera hadir.
+      </p>
+    `;
+  }
+
+  const ms=urutkan(M.filter(m=>m.comp===k));
+
+  if(!ms.length){
+    html+='<p class="message">Belum ada jadwal pertandingan dalam data saat ini.</p>';
+  }else{
+    html+='<p class="note">Jadwal diurutkan dari tanggal dan jam paling awal. Semua waktu dalam WIB.</p>';
+    html+=kelompokTanggal(ms);
+    html+=tabelPrediksi(ms);
+  }
+
+  html+=`
+    <a class="link" href="#riwayat/${x.k}">
+      Lihat riwayat hasil ${esc(x.n)} →
+    </a>
+  `;
+
+  return html;
 }
+
 function tabelRiwayat(all){
-  return `<h3>Tabel riwayat (semua liga)</h3><div class="wrap"><table>${
-    row(['Liga','Tanggal','Laga','Prediksi','Akhir','Pilihan utama','Hasil'],'th')+
-    all.map(r=>row([nama(r.comp),r.kickoff,`${r.home} vs ${r.away}`,r.score,r.final||'-',r.picks[0].label,`<b class="${cls(r.result)}">${r.result}</b>`])).join('')
-  }</table></div>`;
+  return `
+    <h3>Tabel riwayat (semua liga)</h3>
+    <div class="wrap">
+      <table>
+        <thead>
+          ${row([
+            'Liga','Tanggal / WIB','Laga',
+            'Prediksi','Akhir','Pilihan utama','Hasil'
+          ],'th')}
+        </thead>
+        <tbody>
+          ${all.map(r=>row([
+            esc(nama(r.comp)),
+            esc(labelWaktu(r.kickoff)),
+            `${esc(r.home)} vs ${esc(r.away)}`,
+            esc(r.score),
+            esc(r.final||'-'),
+            esc(utama(r).label||'-'),
+            `<b class="${cls(r.result)}">${esc(r.result||'-')}</b>`
+          ])).join('')}
+        </tbody>
+      </table>
+    </div>
+  `;
 }
+
 function riwayat(sub){
-  const all=H.filter(r=>r.result!=='Menunggu');
+  if(historyError){
+    return `
+      <h2>Riwayat hasil</h2>
+      <p class="message">Riwayat belum bisa dimuat. Coba muat ulang halaman.</p>
+    `;
+  }
+
+  const all=urutkan(
+    H.filter(r=>r.result&&r.result!=='Menunggu'),
+    true
+  );
+
   const ada=[...new Set(all.map(r=>r.comp))];
-  const chip=(k,n)=>`<button class="chip ${sub===k?'on':''}" onclick="location.hash='riwayat${k?'/'+k:''}'">${n}</button>`;
-  let h=`<h2>Riwayat hasil</h2><p class="note">Hasil laga yang sudah selesai. Tiap laga hilang otomatis sekitar 24 jam setelah selesai.</p>`;
-  h+=`<div class="chips">${chip('','Semua')+ada.map(c=>chip(c,nama(c))).join('')}</div>`;
+  const chip=(k,n)=>`
+    <button class="chip ${sub===k?'on':''}"
+      onclick="location.hash='riwayat${k?'/'+k:''}'">
+      ${esc(n)}
+    </button>
+  `;
+
+  let html=`
+    <h2>Riwayat hasil</h2>
+    <p class="note">
+      Menampilkan riwayat yang tersedia.
+      Urutan terbaru berdasarkan waktu kick-off, bukan waktu selesai.
+    </p>
+    <div class="chips">
+      ${chip('','Semua')}
+      ${ada.map(c=>chip(c,nama(c))).join('')}
+    </div>
+  `;
+
   const hs=sub?all.filter(r=>r.comp===sub):all;
-  const nilai=hs.filter(r=>r.result!=='Cek manual');
+  const nilai=hs.filter(r=>[
+    'Masuk','Menang setengah','Kalah','Kalah setengah','Push'
+  ].includes(r.result));
   const ok=nilai.filter(r=>win(r.result)).length;
-  const g={};
-  nilai.forEach(r=>{const n=r.picks[0].group;g[n]=g[n]||[0,0];g[n][1]++;if(win(r.result))g[n][0]++;});
-  h+=`<div class="sum">Pilihan utama masuk (termasuk menang setengah): <b>${ok} dari ${nilai.length}</b>`+
-     (Object.keys(g).length?`<div class="note">${Object.entries(g).map(([n,v])=>`${n} ${v[0]}/${v[1]}`).join(' · ')}</div>`:'')+`</div>`;
-  if(!all.length) return h+'<p class="note">Belum ada laga selesai dalam 24 jam terakhir.</p>';
-  h+=hs.map(r=>`<div class="mc">
-    <div class="ko">${nama(r.comp)} · ${r.kickoff} WIB</div>
-    <div class="tm">${r.home} vs ${r.away}</div>
-    <div class="sc">Skor akhir<b>${r.final||'-'}</b> <span class="note">(prediksi ${r.score})</span></div>
-    ${r.picks.map((p,i)=>`<div class="rp"><span>${i?'Alt':'Utama'}: ${p.label}</span><b class="${cls(p.result)}">${p.result}</b></div>`).join('')}
-  </div>`).join('');
-  return h+tabelRiwayat(all);
+  const grup=new Map();
+
+  nilai.forEach(r=>{
+    const n=utama(r).group||'Lainnya';
+    if(!grup.has(n)) grup.set(n,[0,0]);
+    const hitung=grup.get(n);
+    hitung[1]++;
+    if(win(r.result)) hitung[0]++;
+  });
+
+  html+=`
+    <div class="sum">
+      Pilihan utama masuk (termasuk menang setengah):
+      <b>${ok} dari ${nilai.length}</b>
+      <div class="note">
+        Jumlah ini mencakup hasil Push sebagai laga yang dinilai;
+        bukan persentase keuntungan atau akurasi model keseluruhan.
+      </div>
+      ${grup.size?`
+        <div class="note">
+          ${[...grup.entries()].map(([n,v])=>
+            `${esc(n)} ${v[0]}/${v[1]}`
+          ).join(' · ')}
+        </div>
+      `:''}
+    </div>
+  `;
+
+  if(!hs.length){
+    html+='<p class="message">Belum ada riwayat untuk pilihan ini.</p>';
+  }else{
+    html+=hs.map(r=>`
+      <article class="mc">
+        <div class="ko">
+          ${esc(nama(r.comp))} · ${esc(labelWaktu(r.kickoff))}
+        </div>
+        <div class="tm">${esc(r.home)} vs ${esc(r.away)}</div>
+        <div class="sc">
+          Skor akhir <b>${esc(r.final||'-')}</b>
+          <span class="note">(prediksi ${esc(r.score)})</span>
+        </div>
+        ${picks(r).map((p,i)=>`
+          <div class="rp">
+            <span>${i?'Alt':'Utama'}: ${esc(p.label)}</span>
+            <b class="${cls(p.result)}">${esc(p.result||'-')}</b>
+          </div>
+        `).join('')}
+      </article>
+    `).join('');
+  }
+
+  if(all.length) html+=tabelRiwayat(all);
+  return html;
 }
+
 function render(){
+  if(!siap) return;
+
   const k=location.hash.slice(1);
-  const isR=k.startsWith('riwayat');
+  const isR=k==='riwayat'||k.startsWith('riwayat/');
+
   document.getElementById('n1').className=isR?'':'on';
   document.getElementById('n2').className=isR?'on':'';
-  document.getElementById('isi').innerHTML=isR?riwayat(k.split('/')[1]||''):(k?detail(k):beranda());
+
+  document.getElementById('isi').innerHTML=isR
+    ?riwayat(k.split('/')[1]||'')
+    :(k?detail(k):beranda());
+
   window.scrollTo(0,0);
 }
+
+async function bacaJSON(url){
+  const response=await fetch(url,{cache:'no-cache'});
+  if(!response.ok){
+    throw new Error(`${url}: HTTP ${response.status}`);
+  }
+  return response.json();
+}
+
 window.addEventListener('hashchange',render);
-Promise.all([fetch('data.json').then(r=>r.json()),fetch('history.json').then(r=>r.json())]).then(([d,h])=>{
-  M=d.matches;H=h;
-  document.getElementById('upd').textContent='Update terakhir: '+d.updated;
+
+Promise.all([
+  bacaJSON('data.json'),
+  bacaJSON('history.json')
+    .then(h=>{
+      if(!Array.isArray(h)) throw new Error('Format riwayat tidak sesuai');
+      return h;
+    })
+    .catch(()=>{
+      historyError=true;
+      return [];
+    })
+]).then(([d,h])=>{
+  if(!Array.isArray(d.matches)){
+    throw new Error('Format data pertandingan tidak sesuai');
+  }
+
+  const waktuUpdate=bacaWaktu(d.updated);
+  if(Number.isFinite(waktuUpdate)) acuan=waktuUpdate;
+
+  M=urutkan(d.matches);
+  H=urutkan(h,true);
+
+  document.getElementById('upd').textContent=
+    'Update terakhir: '+(d.updated||'Belum tersedia')+
+    (historyError?' · Riwayat gagal dimuat':'');
+
+  siap=true;
   render();
+}).catch(error=>{
+  console.error(error);
+  document.getElementById('upd').textContent='Data belum berhasil dimuat';
+  document.getElementById('isi').innerHTML=`
+    <p class="message">
+      Data pertandingan belum bisa dimuat.
+      Pastikan data.json tersedia dan buka halaman melalui server,
+      lalu coba muat ulang.
+    </p>
+  `;
 });
-</script></body></html>
+</script>
+</body>
+</html>
