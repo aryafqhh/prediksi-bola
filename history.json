@@ -969,8 +969,8 @@
   "kickoff": "01/01 22:00",
   "home": "Bristol City",
   "away": "West Ham",
-  "final": "",
-  "result": "Menunggu",
+  "final": "1-2",
+  "result": "Cek manual",
   "score": "0-2",
   "p1": 15,
   "px": 19,
@@ -987,7 +987,7 @@
     ],
     "q": 67,
     "odds": 1.49,
-    "result": "Menunggu"
+    "result": "Cek manual"
    },
    {
     "label": "1X2 → W2 (tandang menang)",
@@ -998,7 +998,7 @@
     ],
     "q": 66,
     "odds": 1.52,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Handicap Asia → Tim 2 (-0.5)",
@@ -1010,7 +1010,7 @@
     ],
     "q": 66,
     "odds": 1.52,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Total → Under 3.5",
@@ -1022,7 +1022,7 @@
     ],
     "q": 61,
     "odds": 1.63,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Total Asia → Under 3.25",
@@ -1034,9 +1034,10 @@
     ],
     "q": 57,
     "odds": 1.77,
-    "result": "Menunggu"
+    "result": "Menang setengah"
    }
-  ]
+  ],
+  "done_at": "2027-01-02T13:24:25.395510+07:00"
  },
  {
   "id": 562059,
@@ -1044,8 +1045,8 @@
   "kickoff": "01/01 19:30",
   "home": "Millwall",
   "away": "Wolverhampton",
-  "final": "",
-  "result": "Menunggu",
+  "final": "2-0",
+  "result": "Kalah",
   "score": "1-1",
   "p1": 31,
   "px": 24,
@@ -1062,7 +1063,7 @@
     ],
     "q": 69,
     "odds": 1.44,
-    "result": "Menunggu"
+    "result": "Kalah"
    },
    {
     "label": "Total → Under 3.5",
@@ -1074,7 +1075,7 @@
     ],
     "q": 66,
     "odds": 1.51,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Handicap Asia → Tim 2 (+0.25)",
@@ -1086,7 +1087,7 @@
     ],
     "q": 65,
     "odds": 1.53,
-    "result": "Menunggu"
+    "result": "Kalah"
    },
    {
     "label": "Total Asia → Over 2.25",
@@ -1098,7 +1099,7 @@
     ],
     "q": 63,
     "odds": 1.58,
-    "result": "Menunggu"
+    "result": "Kalah setengah"
    },
    {
     "label": "BTTS → Ya",
@@ -1109,9 +1110,10 @@
     ],
     "q": 59,
     "odds": 1.71,
-    "result": "Menunggu"
+    "result": "Kalah"
    }
-  ]
+  ],
+  "done_at": "2027-01-02T13:24:25.395510+07:00"
  },
  {
   "id": 562058,
@@ -1119,8 +1121,8 @@
   "kickoff": "01/01 22:00",
   "home": "Wrexham",
   "away": "Bolton",
-  "final": "",
-  "result": "Menunggu",
+  "final": "1-2",
+  "result": "Masuk",
   "score": "1-1",
   "p1": 50,
   "px": 24,
@@ -1138,7 +1140,7 @@
     ],
     "q": 69,
     "odds": 1.45,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Handicap Asia → Tim 2 (+1)",
@@ -1150,7 +1152,7 @@
     ],
     "q": 65,
     "odds": 1.53,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Total Asia → Under 3.25",
@@ -1162,7 +1164,7 @@
     ],
     "q": 65,
     "odds": 1.54,
-    "result": "Menunggu"
+    "result": "Menang setengah"
    },
    {
     "label": "Gol Berikutnya (1) → Tim 1",
@@ -1173,7 +1175,7 @@
     ],
     "q": 56,
     "odds": 1.79,
-    "result": "Menunggu"
+    "result": "Cek manual"
    },
    {
     "label": "BTTS → Ya",
@@ -1184,9 +1186,10 @@
     ],
     "q": 55,
     "odds": 1.8,
-    "result": "Menunggu"
+    "result": "Masuk"
    }
-  ]
+  ],
+  "done_at": "2027-01-02T13:24:25.395510+07:00"
  },
  {
   "id": 562057,
@@ -1194,8 +1197,8 @@
   "kickoff": "01/01 22:00",
   "home": "Swansea",
   "away": "Charlton",
-  "final": "",
-  "result": "Menunggu",
+  "final": "3-1",
+  "result": "Kalah",
   "score": "1-0",
   "p1": 56,
   "px": 24,
@@ -1213,7 +1216,7 @@
     ],
     "q": 65,
     "odds": 1.55,
-    "result": "Menunggu"
+    "result": "Kalah"
    },
    {
     "label": "Handicap Asia → Tim 1 (-0.25)",
@@ -1225,7 +1228,7 @@
     ],
     "q": 64,
     "odds": 1.57,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Gol Berikutnya (1) → Tim 1",
@@ -1236,7 +1239,7 @@
     ],
     "q": 60,
     "odds": 1.66,
-    "result": "Menunggu"
+    "result": "Cek manual"
    },
    {
     "label": "1X2 → W1 (tuan rumah menang)",
@@ -1247,7 +1250,7 @@
     ],
     "q": 56,
     "odds": 1.78,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Double Chance → 12 (tidak seri)",
@@ -1258,9 +1261,10 @@
     ],
     "q": 76,
     "odds": 1.31,
-    "result": "Menunggu"
+    "result": "Masuk"
    }
-  ]
+  ],
+  "done_at": "2027-01-02T13:24:25.395510+07:00"
  },
  {
   "id": 562056,
@@ -1268,8 +1272,8 @@
   "kickoff": "01/01 22:00",
   "home": "Norwich",
   "away": "Lincoln City",
-  "final": "",
-  "result": "Menunggu",
+  "final": "3-0",
+  "result": "Cek manual",
   "score": "2-0",
   "p1": 67,
   "px": 19,
@@ -1286,7 +1290,7 @@
     ],
     "q": 68,
     "odds": 1.47,
-    "result": "Menunggu"
+    "result": "Cek manual"
    },
    {
     "label": "1X2 → W1 (tuan rumah menang)",
@@ -1297,7 +1301,7 @@
     ],
     "q": 67,
     "odds": 1.49,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Handicap Asia → Tim 1 (-0.75)",
@@ -1309,7 +1313,7 @@
     ],
     "q": 63,
     "odds": 1.59,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Total → Under 3.5",
@@ -1321,7 +1325,7 @@
     ],
     "q": 61,
     "odds": 1.63,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Hasil + Total → Tim 1 & Over 1.5",
@@ -1334,9 +1338,10 @@
     ],
     "q": 58,
     "odds": 1.73,
-    "result": "Menunggu"
+    "result": "Masuk"
    }
-  ]
+  ],
+  "done_at": "2027-01-02T13:24:25.395510+07:00"
  },
  {
   "id": 562055,
@@ -1344,8 +1349,8 @@
   "kickoff": "01/01 22:00",
   "home": "West Brom",
   "away": "Stoke",
-  "final": "",
-  "result": "Menunggu",
+  "final": "1-0",
+  "result": "Masuk",
   "score": "1-1",
   "p1": 41,
   "px": 27,
@@ -1362,7 +1367,7 @@
     ],
     "q": 69,
     "odds": 1.45,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Handicap Asia → Tim 1 (+0.25)",
@@ -1374,7 +1379,7 @@
     ],
     "q": 64,
     "odds": 1.56,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Total Asia → Under 2.75",
@@ -1386,7 +1391,7 @@
     ],
     "q": 64,
     "odds": 1.57,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Total → Under 2.5",
@@ -1398,7 +1403,7 @@
     ],
     "q": 57,
     "odds": 1.76,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "BTTS → Tidak",
@@ -1409,9 +1414,10 @@
     ],
     "q": 51,
     "odds": 1.94,
-    "result": "Menunggu"
+    "result": "Masuk"
    }
-  ]
+  ],
+  "done_at": "2027-01-02T13:24:25.395510+07:00"
  },
  {
   "id": 562054,
@@ -1419,8 +1425,8 @@
   "kickoff": "01/01 22:00",
   "home": "Birmingham",
   "away": "Portsmouth",
-  "final": "",
-  "result": "Menunggu",
+  "final": "2-1",
+  "result": "Masuk",
   "score": "1-1",
   "p1": 55,
   "px": 23,
@@ -1438,7 +1444,7 @@
     ],
     "q": 69,
     "odds": 1.45,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Total Asia → Under 3.25",
@@ -1450,7 +1456,7 @@
     ],
     "q": 65,
     "odds": 1.54,
-    "result": "Menunggu"
+    "result": "Menang setengah"
    },
    {
     "label": "Handicap Asia → Tim 1 (-0.25)",
@@ -1462,7 +1468,7 @@
     ],
     "q": 63,
     "odds": 1.6,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Gol Berikutnya (1) → Tim 1",
@@ -1473,7 +1479,7 @@
     ],
     "q": 60,
     "odds": 1.67,
-    "result": "Menunggu"
+    "result": "Cek manual"
    },
    {
     "label": "1X2 → W1 (tuan rumah menang)",
@@ -1484,9 +1490,10 @@
     ],
     "q": 55,
     "odds": 1.81,
-    "result": "Menunggu"
+    "result": "Masuk"
    }
-  ]
+  ],
+  "done_at": "2027-01-02T13:24:25.395510+07:00"
  },
  {
   "id": 562053,
@@ -1494,8 +1501,8 @@
   "kickoff": "01/01 22:00",
   "home": "Derby County",
   "away": "Blackburn",
-  "final": "",
-  "result": "Menunggu",
+  "final": "1-1",
+  "result": "Masuk",
   "score": "1-1",
   "p1": 32,
   "px": 26,
@@ -1512,7 +1519,7 @@
     ],
     "q": 68,
     "odds": 1.48,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Total Asia → Over 2",
@@ -1524,7 +1531,7 @@
     ],
     "q": 65,
     "odds": 1.54,
-    "result": "Menunggu"
+    "result": "Push (kembali)"
    },
    {
     "label": "Handicap Asia → Tim 2 (+0.25)",
@@ -1536,7 +1543,7 @@
     ],
     "q": 63,
     "odds": 1.59,
-    "result": "Menunggu"
+    "result": "Menang setengah"
    },
    {
     "label": "BTTS → Ya",
@@ -1547,7 +1554,7 @@
     ],
     "q": 53,
     "odds": 1.88,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Total → Under 2.5",
@@ -1559,9 +1566,10 @@
     ],
     "q": 51,
     "odds": 1.95,
-    "result": "Menunggu"
+    "result": "Masuk"
    }
-  ]
+  ],
+  "done_at": "2027-01-02T13:24:25.395510+07:00"
  },
  {
   "id": 562052,
@@ -1569,8 +1577,8 @@
   "kickoff": "02/01 00:30",
   "home": "Burnley",
   "away": "Sheffield Utd",
-  "final": "",
-  "result": "Menunggu",
+  "final": "4-2",
+  "result": "Kalah",
   "score": "1-1",
   "p1": 29,
   "px": 24,
@@ -1587,7 +1595,7 @@
     ],
     "q": 71,
     "odds": 1.4,
-    "result": "Menunggu"
+    "result": "Kalah"
    },
    {
     "label": "Total Asia → Over 2.25",
@@ -1599,7 +1607,7 @@
     ],
     "q": 65,
     "odds": 1.54,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Total → Under 3.5",
@@ -1611,7 +1619,7 @@
     ],
     "q": 65,
     "odds": 1.55,
-    "result": "Menunggu"
+    "result": "Kalah"
    },
    {
     "label": "Handicap Asia → Tim 2 (0)",
@@ -1623,7 +1631,7 @@
     ],
     "q": 63,
     "odds": 1.6,
-    "result": "Menunggu"
+    "result": "Kalah"
    },
    {
     "label": "BTTS → Ya",
@@ -1634,9 +1642,10 @@
     ],
     "q": 59,
     "odds": 1.68,
-    "result": "Menunggu"
+    "result": "Masuk"
    }
-  ]
+  ],
+  "done_at": "2027-01-02T13:24:25.395510+07:00"
  },
  {
   "id": 562051,
@@ -1644,8 +1653,8 @@
   "kickoff": "01/01 22:00",
   "home": "Watford",
   "away": "QPR",
-  "final": "",
-  "result": "Menunggu",
+  "final": "0-1",
+  "result": "Masuk",
   "score": "1-1",
   "p1": 27,
   "px": 25,
@@ -1663,7 +1672,7 @@
     ],
     "q": 64,
     "odds": 1.55,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Handicap Asia → Tim 2 (0)",
@@ -1675,7 +1684,7 @@
     ],
     "q": 63,
     "odds": 1.58,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Double Chance → X2 (tandang menang/seri)",
@@ -1686,7 +1695,7 @@
     ],
     "q": 73,
     "odds": 1.38,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Gol Berikutnya (1) → Tim 2",
@@ -1697,7 +1706,7 @@
     ],
     "q": 54,
     "odds": 1.85,
-    "result": "Menunggu"
+    "result": "Cek manual"
    },
    {
     "label": "BTTS → Ya",
@@ -1708,9 +1717,10 @@
     ],
     "q": 53,
     "odds": 1.89,
-    "result": "Menunggu"
+    "result": "Kalah"
    }
-  ]
+  ],
+  "done_at": "2027-01-02T13:24:25.395510+07:00"
  },
  {
   "id": 562050,
@@ -1718,8 +1728,8 @@
   "kickoff": "01/01 22:00",
   "home": "Southampton",
   "away": "Cardiff",
-  "final": "",
-  "result": "Menunggu",
+  "final": "2-1",
+  "result": "Masuk",
   "score": "2-1",
   "p1": 56,
   "px": 20,
@@ -1736,7 +1746,7 @@
     ],
     "q": 71,
     "odds": 1.41,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Handicap Asia → Tim 2 (+1.5)",
@@ -1748,7 +1758,7 @@
     ],
     "q": 65,
     "odds": 1.54,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Total Asia → Over 3.25",
@@ -1760,7 +1770,7 @@
     ],
     "q": 60,
     "odds": 1.66,
-    "result": "Menunggu"
+    "result": "Kalah setengah"
    },
    {
     "label": "Gol Berikutnya (1) → Tim 1",
@@ -1771,7 +1781,7 @@
     ],
     "q": 59,
     "odds": 1.69,
-    "result": "Menunggu"
+    "result": "Cek manual"
    },
    {
     "label": "1X2 → W1 (tuan rumah menang)",
@@ -1782,9 +1792,10 @@
     ],
     "q": 56,
     "odds": 1.8,
-    "result": "Menunggu"
+    "result": "Masuk"
    }
-  ]
+  ],
+  "done_at": "2027-01-02T13:24:25.395510+07:00"
  },
  {
   "id": 562049,
@@ -1792,8 +1803,8 @@
   "kickoff": "01/01 22:00",
   "home": "Middlesbrough",
   "away": "Preston NE",
-  "final": "",
-  "result": "Menunggu",
+  "final": "7-1",
+  "result": "Cek manual",
   "score": "2-0",
   "p1": 66,
   "px": 19,
@@ -1810,7 +1821,7 @@
     ],
     "q": 67,
     "odds": 1.49,
-    "result": "Menunggu"
+    "result": "Cek manual"
    },
    {
     "label": "1X2 → W1 (tuan rumah menang)",
@@ -1821,7 +1832,7 @@
     ],
     "q": 66,
     "odds": 1.52,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Handicap Asia → Tim 1 (-0.5)",
@@ -1833,7 +1844,7 @@
     ],
     "q": 66,
     "odds": 1.52,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Total → Under 3.5",
@@ -1845,7 +1856,7 @@
     ],
     "q": 62,
     "odds": 1.63,
-    "result": "Menunggu"
+    "result": "Kalah"
    },
    {
     "label": "Total Asia → Under 3.25",
@@ -1857,9 +1868,10 @@
     ],
     "q": 57,
     "odds": 1.76,
-    "result": "Menunggu"
+    "result": "Kalah"
    }
-  ]
+  ],
+  "done_at": "2027-01-02T13:24:25.395510+07:00"
  },
  {
   "id": 560731,
@@ -2398,8 +2410,8 @@
   "kickoff": "02/01 03:00",
   "home": "Leeds United",
   "away": "Everton",
-  "final": "",
-  "result": "Menunggu",
+  "final": "3-1",
+  "result": "Masuk",
   "score": "1-0",
   "p1": 61,
   "px": 24,
@@ -2417,7 +2429,7 @@
     ],
     "q": 67,
     "odds": 1.5,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "Handicap Asia → Tim 2 (+1.5)",
@@ -2429,7 +2441,7 @@
     ],
     "q": 66,
     "odds": 1.52,
-    "result": "Menunggu"
+    "result": "Kalah"
    },
    {
     "label": "Gol Berikutnya (1) → Tim 1",
@@ -2440,7 +2452,7 @@
     ],
     "q": 64,
     "odds": 1.55,
-    "result": "Menunggu"
+    "result": "Cek manual"
    },
    {
     "label": "Total Asia → Over 1.75",
@@ -2452,7 +2464,7 @@
     ],
     "q": 62,
     "odds": 1.63,
-    "result": "Menunggu"
+    "result": "Masuk"
    },
    {
     "label": "BTTS → Tidak",
@@ -2463,9 +2475,10 @@
     ],
     "q": 61,
     "odds": 1.63,
-    "result": "Menunggu"
+    "result": "Kalah"
    }
-  ]
+  ],
+  "done_at": "2027-01-02T13:24:25.395510+07:00"
  },
  {
   "id": 560723,

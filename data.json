@@ -1,5 +1,5 @@
 {
- "updated": "02/01/2027 04:42 WIB",
+ "updated": "02/01/2027 13:24 WIB",
  "matches": [
   {
    "id": 558471,
@@ -149,81 +149,6 @@
      ],
      "q": 56,
      "odds": 1.79,
-     "result": "Menunggu"
-    }
-   ]
-  },
-  {
-   "id": 562052,
-   "comp": "ELC",
-   "kickoff": "02/01 00:30",
-   "home": "Burnley",
-   "away": "Sheffield Utd",
-   "final": "",
-   "result": "Menunggu",
-   "score": "1-1",
-   "p1": 29,
-   "px": 24,
-   "p2": 48,
-   "btts": 59,
-   "exp": 3.0,
-   "picks": [
-    {
-     "label": "Double Chance → X2 (tandang menang/seri)",
-     "group": "Double Chance",
-     "spec": [
-      "dc",
-      "X2"
-     ],
-     "q": 71,
-     "odds": 1.4,
-     "result": "Menunggu"
-    },
-    {
-     "label": "Total Asia → Over 2.25",
-     "group": "Total Asia",
-     "spec": [
-      "tot",
-      "over",
-      2.25
-     ],
-     "q": 65,
-     "odds": 1.54,
-     "result": "Menunggu"
-    },
-    {
-     "label": "Total → Under 3.5",
-     "group": "Total",
-     "spec": [
-      "tot",
-      "under",
-      3.5
-     ],
-     "q": 65,
-     "odds": 1.55,
-     "result": "Menunggu"
-    },
-    {
-     "label": "Handicap Asia → Tim 2 (0)",
-     "group": "Handicap Asia",
-     "spec": [
-      "ah",
-      "2",
-      0
-     ],
-     "q": 63,
-     "odds": 1.6,
-     "result": "Menunggu"
-    },
-    {
-     "label": "BTTS → Ya",
-     "group": "BTTS",
-     "spec": [
-      "btts",
-      1
-     ],
-     "q": 59,
-     "odds": 1.68,
      "result": "Menunggu"
     }
    ]
@@ -755,81 +680,6 @@
      ],
      "q": 55,
      "odds": 1.8,
-     "result": "Menunggu"
-    }
-   ]
-  },
-  {
-   "id": 560724,
-   "comp": "PL",
-   "kickoff": "02/01 03:00",
-   "home": "Leeds United",
-   "away": "Everton",
-   "final": "",
-   "result": "Menunggu",
-   "score": "1-0",
-   "p1": 61,
-   "px": 24,
-   "p2": 15,
-   "btts": 39,
-   "exp": 2.29,
-   "picks": [
-    {
-     "label": "Total → Over 1.5",
-     "group": "Total",
-     "spec": [
-      "tot",
-      "over",
-      1.5
-     ],
-     "q": 67,
-     "odds": 1.5,
-     "result": "Menunggu"
-    },
-    {
-     "label": "Handicap Asia → Tim 2 (+1.5)",
-     "group": "Handicap Asia",
-     "spec": [
-      "ah",
-      "2",
-      1.5
-     ],
-     "q": 66,
-     "odds": 1.52,
-     "result": "Menunggu"
-    },
-    {
-     "label": "Gol Berikutnya (1) → Tim 1",
-     "group": "Gol Berikutnya",
-     "spec": [
-      "next",
-      1
-     ],
-     "q": 64,
-     "odds": 1.55,
-     "result": "Menunggu"
-    },
-    {
-     "label": "Total Asia → Over 1.75",
-     "group": "Total Asia",
-     "spec": [
-      "tot",
-      "over",
-      1.75
-     ],
-     "q": 62,
-     "odds": 1.63,
-     "result": "Menunggu"
-    },
-    {
-     "label": "BTTS → Tidak",
-     "group": "BTTS",
-     "spec": [
-      "btts",
-      0
-     ],
-     "q": 61,
-     "odds": 1.63,
      "result": "Menunggu"
     }
    ]
